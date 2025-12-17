@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 💰 KU-Money App
 
 > Frontend aplikasi SaaS (Software as a Service) untuk manajemen keuangan pribadi yang dibangun dengan Vue.js 3
@@ -660,3 +661,6 @@ Jika ada pertanyaan atau issues:
 ---
 
 **Made with ❤️ for personal finance management**
+=======
+# project_moneyku_frontend
+>>>>>>> 79a7cc764f8e48e25abaccec7b226331f05a51d7
